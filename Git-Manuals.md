@@ -143,6 +143,12 @@ git push origin [branch-name]
 ```
 git pull --rebase origin [branch name]
 ```
+# Merge
+## Conflicts
+For resolving conflicts you should run git merge tools.[Kdiff3](http://naleid.com/blog/2012/01/12/how-to-use-kdiff3-as-a-3-way-merge-tool-with-mercurial-git-and-tower-app) is one of good merge tools.
+```
+git mergetool
+```
 
 
 
