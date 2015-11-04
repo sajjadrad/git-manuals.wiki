@@ -128,7 +128,7 @@ git log
 ## Try last commit again
 
 ```
-git commit --amend
+git commit --amend -m "Message"
 ```
 
 # Push and pull
